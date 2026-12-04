@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering field notes</title>
+  <desc id="desc">A navy and yellow engineering diagram: understand, build, verify, operate.</desc>
+  <rect width="1200" height="260" fill="#10161e"/>
+  <g stroke="#263644" fill="none"><path d="M0 52h1200M0 104h1200M0 156h1200M0 208h1200M200 0v260M400 0v260M600 0v260M800 0v260M1000 0v260"/><rect x="18" y="18" width="1164" height="224"/></g>
+  <path d="M46 40v28h28M1154 220v-28h-28" fill="none" stroke="#f5d34f" stroke-width="3"/>
+  <text x="60" y="70" fill="#f1eee5" font-family="monospace" font-size="20" letter-spacing="4">ENGINEERING / FIELD NOTES</text>
+  <text x="60" y="115" fill="#b9c5d4" font-family="Arial,sans-serif" font-size="24">From the problem to a working system.</text>
+  <path d="M114 183H1080" stroke="#f5d34f" stroke-width="2"/>
+  <g fill="#10161e" stroke="#f5d34f" stroke-width="2"><circle cx="114" cy="183" r="8"/><circle cx="414" cy="183" r="8"/><circle cx="714" cy="183" r="8"/><circle cx="1080" cy="183" r="8"/></g>
+  <g fill="#f1eee5" font-family="monospace" font-size="16" letter-spacing="2"><text x="60" y="222">UNDERSTAND</text><text x="390" y="222">BUILD</text><text x="686" y="222">VERIFY</text><text x="1035" y="222">OPERATE</text></g>
+</svg>
+
