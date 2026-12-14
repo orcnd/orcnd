@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-labelledby="t">
+<title id="t">Pocket 1: Ship into a live system</title>
+<rect width="1200" height="150" rx="20" fill="#efe9dc"/>
+<rect x="28" y="28" width="94" height="94" rx="18" fill="#34402f"/>
+<text x="75" y="98" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="54" font-weight="800" fill="#e0662a">1</text>
+<text x="152" y="72" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="#1f241b">Ship into a live system</text>
+<text x="152" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#6d6a5c">Work in someone else's codebase, deploy, and check it on the real site.</text>
+<rect x="1040" y="44" width="92" height="66" rx="10" fill="none" stroke="#34402f" stroke-width="6"/><path d="M990 77h58m-16-16l16 16l-16 16" fill="none" stroke="#e0662a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M1068 78l10 10l22-22" fill="none" stroke="#34402f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-labelledby="t">
+<title id="t">Pocket 3: Inside other people's platforms</title>
+<rect width="1200" height="150" rx="20" fill="#efe9dc"/>
+<rect x="28" y="28" width="94" height="94" rx="18" fill="#34402f"/>
+<text x="75" y="98" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="54" font-weight="800" fill="#e0662a">3</text>
+<text x="152" y="72" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="#1f241b">Inside other people's platforms</text>
+<text x="152" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#6d6a5c">Plugins and apps that run in systems I did not build.</text>
+<rect x="1066" y="40" width="70" height="74" rx="12" fill="none" stroke="#34402f" stroke-width="6"/><path d="M1090 66v22M1112 66v22" stroke="#34402f" stroke-width="6" stroke-linecap="round"/><path d="M984 77h34" stroke="#34402f" stroke-width="6" stroke-linecap="round"/><rect x="1016" y="58" width="36" height="38" rx="6" fill="#e0662a"/><path d="M1052 68h16M1052 86h16" stroke="#e0662a" stroke-width="6" stroke-linecap="round"/>
+</svg>
